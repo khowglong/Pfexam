@@ -40,8 +40,8 @@ h1{font-size:24px;margin:0;font-family:var(--zh);letter-spacing:.01em}
 .bar{height:4px;border-radius:2px;background:var(--line);overflow:hidden;display:flex}
 .bar i{display:block;height:100%} .bar .o{background:var(--ok)} .bar .x{background:var(--bad)}
 .pool{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
-.pbtn{flex:1;min-width:0;font:inherit;font-weight:600;font-size:13.5px;padding:10px 4px;border:0;background:transparent;color:var(--muted);cursor:pointer;line-height:1.3}
-.pbtn small{display:block;font-weight:500;font-size:10.5px;white-space:nowrap;font-family:var(--zh)}
+.pbtn{flex:1;min-width:0;font:inherit;font-weight:600;font-size:12.5px;padding:9px 2px;border:0;background:transparent;color:var(--muted);cursor:pointer;line-height:1.3}
+.pbtn small{display:block;font-weight:500;font-size:9.5px;white-space:nowrap;font-family:var(--zh)}
 .pbtn+.pbtn{border-left:1px solid var(--line)}
 .pbtn[aria-pressed="true"]{background:var(--accent);color:var(--surface)}
 .label{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
@@ -127,7 +127,7 @@ if(TCM_USERS[TCM_AUTH])document.body.className="";
       <h1>中医内科学 Exam</h1>
       <p class="credit">KW Jirachai</p>
       <p class="sub" style="margin:2px 0 0"><span id="sync"></span></p>
-      <p class="sub">ข้อสอบจากไฟล์ 中医内科学临床考试复习 (Sorat Liu) · 20 โรค · 5 ชุด</p>
+      <p class="sub">ข้อสอบจากไฟล์ 中医内科学临床考试复习 (Sorat Liu) · 20 โรค · 6 ชุด</p>
     </div>
     <div class="topright">
       <button class="themebtn" id="theme" aria-label="สลับ dark mode" title="Dark mode">◐</button>
@@ -147,6 +147,7 @@ if(TCM_USERS[TCM_AUTH])document.body.className="";
       <button class="pbtn" data-p="p3" aria-pressed="false">ชุด 3<small>方 → 病·证</small></button>
       <button class="pbtn" data-p="p4" aria-pressed="false">ชุด 4<small>病例 → 辨证</small></button>
       <button class="pbtn" data-p="p5" aria-pressed="false">ชุด 5<small>基础常识</small></button>
+      <button class="pbtn" data-p="p6" aria-pressed="false">ชุด 6<small>中药学</small></button>
     </div>
     <span class="label">หมวด</span>
     <div class="chips" id="chips"></div>
@@ -174,7 +175,7 @@ if(TCM_USERS[TCM_AUTH])document.body.className="";
     <span class="label">แผนที่ข้อ</span>
     <div class="map" id="map"></div>
   </section>
-  <p class="ref">อ้างอิงข้อมูลจากไฟล์ 中医内科学临床考试复习 by Sorat Liu และ 100条中医的基础常识 (ชุด 5) เท่านั้น · ตัวยาแสดงโดยไม่ระบุน้ำหนัก · เคสผู้ป่วยในชุด 4 แต่งโดย AI (辨证 / 证机 / 方 อิงไฟล์)</p>
+  <p class="ref">อ้างอิงข้อมูลจากไฟล์ 中医内科学临床考试复习 by Sorat Liu 100条中医的基础常识 (ชุด 5) และเอกสารทบทวน 中药学 (ชุด 6) เท่านั้น · ตัวยาแสดงโดยไม่ระบุน้ำหนัก · เคสผู้ป่วยในชุด 4 แต่งโดย AI (辨证 / 证机 / 方 อิงไฟล์)</p>
 </div></div>
 
 <script id="data" type="text/plain">
@@ -423,6 +424,148 @@ if(TCM_USERS[TCM_AUTH])document.body.className="";
 气血虚弱，胞宫、胞脉失于濡养
 肾气虚损，精血不足，胞宫、胞脉失于濡养
 </script>
+<script id="set6" type="text/plain">
+1|解表药的味多是|辛味|酸味|甘味|苦味|咸味|A|
+2|能缓和拘急疼痛的药物大多具有的药味是|苦味|咸味|辛味|甘味|酸味|D|
+3|下列哪项属于升浮药物的功效|止咳平喘|渗湿利尿|息风潜阳|祛风散寒|清热泻下|D|เล่มติ๊ก E แต่ในเล่มแก้เป็น D
+4|归经的理论基础是|阴阳学说|五行学说|运气学说|整体观念|脏腑经络理论|E|归经 แบ่งเป็น 归脏腑 / 归经络
+5|蝉蜕的主要归经是|肺、脾|肺、肾|肺、心|肺、肝|肺、大肠|D|
+6|干姜配伍附子，可降低附子的毒性，属|相须|相使|相畏|相杀|相反|D|
+7|使用化痰药治疗癫痫、惊厥者，最常配伍的是|清热、消食药|平肝息风、安神药|安神、理气药|安神、泻下药|补虚、消食药|B|
+8|下列各组药物中，不属于配伍禁忌的是|川贝母与川乌|藜芦与赤芍|肉桂与赤石脂|水银与砒霜|硫黄与厚朴|E|
+9|人参配莱菔子在药物七情配伍关系中属|相使|相畏|相杀|相反|相恶|E|
+10|下列各组药物中，属于配伍禁忌的是|巴豆与牵牛|丁香与三棱|牙硝与郁金|官桂与五灵脂|人参与赤石脂|A|
+11|下列药物中，不宜与藜芦配伍的是|黄芩|黄连|黄柏|龙胆草|苦参|E|
+12|“十九畏”中，人参“畏”的是|三棱|朴硝|硫黄|五灵脂|密陀僧|D|
+13|孕妇应慎用的药物是|金银花|连翘|牛黄|鱼腥草|蒲公英|C|
+14|龟甲入汤剂应当|包煎|先煎|后下|另煎|烊化|B|
+15|钩藤入汤剂宜|先煎|后下|包煎|另煎|烊化|B|
+16|辛夷入汤剂宜|烊化|冲服|后下|包煎|先煎|D|
+17|入汤剂宜另煎的药物是|人参|当归|黄芪|杜仲|石斛|A|
+18|下列药物入汤剂宜包煎的是|茯苓|滑石|地肤子|泽泻|茵陈蒿|B|
+19|下列各药中，入汤剂宜包煎的药物是|砂仁|沉香|磁石|五灵脂|天南星|D|
+20|清热燥湿药的性味多为|苦，寒|甘，寒|辛、苦，温|甘、苦，温|甘、辛，温|A|
+21|麻黄具有的功效是|解鱼蟹毒|平喘利水|祛风胜湿|行气宽中|温经通阳|B|解鱼蟹毒、行气宽中→紫苏；祛风胜湿→羌活；温经通阳→桂枝
+22|既治风寒表实无汗又治风寒表虚有汗的药物是|麻黄|紫苏|桂枝|香薷|荆芥|C|
+23|细辛具有的功效是|回阳救逆|温肝暖肾|温中降逆|宣通鼻窍|理气和胃|D|
+24|下列解表药中兼有化湿和中功效的是|紫苏|香薷|生姜|白芷|防风|B|
+25|功能祛风散寒止痛，善治巅顶头痛的药物是|白芷|藁本|细辛|吴茱萸|苍耳子|B|白芷→阳明；细辛→少阴；吴茱萸→厥阴
+26|既可用于外感风寒，又可用于外感风热的药物是|麻黄|防风|桂枝|紫苏|羌活|B|
+27|治疗外感发热，邪郁肌腠，项背强痛者，应首选|荆芥|白芷|薄荷|葛根|柴胡|D|
+28|下列各项，不属薄荷功效的是|疏散风热|疏肝行气|清热凉血|透疹利咽|清利头目|C|
+29|薄荷、牛蒡子除均可疏散风热外，还具有的功效是|利咽透疹|宣肺祛痰|明目退翳|息风止痉|疏肝理气|A|
+30|治疗风热郁闭，咽喉肿痛，大便秘结者，应首选|薄荷|蝉蜕|菊花|蔓荆子|牛蒡子|E|
+31|芦根、淡竹叶的共同功效，除清热除烦外，还有|利尿|止呕|生津|排脓|疏肝理气|A|ถ้าเป็น 生津 ควรเป็น 竹叶 ไม่ใช่ 淡竹叶
+32|肺热壅盛，喘促气急，治疗宜与平喘药配伍的是|栀子|芦根|石膏|夏枯草|淡竹叶|C|
+33|功能泻火除烦，善于清泻三焦火邪的药物是|栀子|决明子|金银花|夏枯草|芦根|A|
+34|下列具有清热生津、止呕、除烦功效的药物|大青叶|鱼腥草|夏枯草|蒲公英|芦根|E|
+35|胃火炽盛，消谷善饥，烦渴多饮者，治疗宜选用|黄柏|栀子|黄连|黄芩|苦参|C|เล่มติ๊ก D (黄芩) แต่ในเล่มแก้เป็น C 黄连
+36|黄芩具有而黄柏不具有的功效是|燥湿|泻火|解毒|清肺热|退虚热|D|
+37|具有燥湿功效的药物是|蒲公英|紫花地丁|鱼腥草|穿心莲|青黛|D|
+38|贯众具有的功效是|止血|止泻|止呕|止咳|止痒|A|
+39|具有清热、解毒、养阴功效的药物是|玄参|赤芍|紫草|生地黄|牡丹皮|A|玄参 滋阴解毒；生地黄 养阴生津 ไม่มี 解毒
+40|治疗大头瘟毒，头面红肿，咽喉不利，宜首选|穿心莲|板蓝根|金银花|山豆根|蒲公英|B|
+41|治疗咽喉红肿疼痛，兼有肺热咳嗽痰多者，应首选|射干|鱼腥草|马勃|板蓝根|山豆根|A|
+42|患者，女，30岁。产后5天，右侧乳房红肿胀痛，触摸到硬块，大便如常，小便色黄。治疗应首选|大青叶|蒲公英|淡竹叶|栀子|知母|B|
+43|生地黄、玄参的共同功效除清热凉血外还有|止血|解毒|养阴|利尿|化瘀|C|
+44|具有养阴生津功效的药物是|生地黄|牡丹皮|赤芍|紫草|金银花|A|
+45|治疗血热妄行，应首选|生地黄|玄参|牡丹皮|赤芍|羚羊角|A|生地黄 มี 止血；牡丹皮、赤芍 → 活血
+46|治疗肝火上炎，目珠疼痛，瘰疬痰核，宜选用|石膏|知母|栀子|天花粉|夏枯草|E|
+47|被誉为“治痢要药”的药物是|连翘|白头翁|土茯苓|蒲公英|板蓝根|B|
+48|被誉为“疮家圣药”的药物是|连翘|白头翁|土茯苓|蒲公英|板蓝根|A|
+49|具有凉血解毒功效的药物是|大黄|芒硝|芦荟|火麻仁|桃仁|A|
+50|郁李仁具有的功效是|凉血祛瘀|清肝泻火|利水消肿|软坚散结|凉血解毒|C|
+51|具有消肿散结功效的药物是|芫花|巴豆|甘遂|牵牛子|芦荟|C|
+52|既能疏肝破气，又能散结消滞的药物是|陈皮|青皮|枳实|木香|香附|B|
+53|性微寒的行气药是|木香|香附|沉香|薤白|枳实|E|木香 温；香附 平；沉香 温；薤白 温；枳实 微寒
+54|具有行气调中止痛功效的药物是|柿蒂|木香|香附|乌药|薤白|B|
+55|具有行气止痛，温肾纳气功效的药物是|香附|青皮|沉香|木香|佛手|C|
+56|患者，男，50岁，素体肥胖，胸闷憋气，时感胸痛，甚则胸痛彻背，舌质紫暗，苔薄腻，脉弦滑。治疗应首选|青皮|乌药|薤白|木香|香附|A|⚠ เฉลยตามเล่ม 青皮 (疏肝破气，消积化滞) — ตำราทั่วไปมักตอบ 薤白 สำหรับ 胸痹
+57|既能消食化积，又能降气化痰的药物是|山楂|神曲|莱菔子|麦芽|谷芽|C|
+58|治疗外感表征兼有食积者，应选用的药物是|神曲|麦芽|青皮|莪术|山楂|A|
+59|驱虫药的服用时间是|饭前服|空腹服|饭后服|定时服|睡前服|B|饭前服→补虚药、胃肠病；空腹服→峻下逐水、攻积导滞、驱虫药；饭后服→消食健胃药、刺激胃肠的药；定时服→截疟；睡前服→安神药
+60|具有行气消积功效的药物是|使君子|苦楝皮|槟榔|贯众|雷丸|C|
+61|独活具有的功效是|活血|行气|化痰|泻下|解表|E|
+62|五加皮具有的功效是|通便|利尿|凉血|安胎|和胃|B|
+63|桑寄生、五加皮除可祛风湿外，还具有的功效是|清热安胎|利尿消肿|定惊止痉|温通经络|补肝肾，强筋骨|E|
+64|既能祛风湿，又能消骨鲠的药物是|威灵仙|防己|狗脊|独活|木瓜|A|
+65|既能祛风湿，又能强腰膝的药物是|威灵仙|防己|狗脊|独活|木瓜|C|
+66|既能祛风湿，又能温经止痛的药物是|独活|秦艽|防己|狗脊|川乌|E|川乌 散寒止痛
+67|既能祛风湿，又能退虚热的药物是|独活|秦艽|防己|狗脊|川乌|B|
+68|具有燥湿健脾、祛风湿、发汗、明目功效的药物是|苍术|厚朴|藿香|佩兰|砂仁|A|
+69|砂仁具有的功效是|温肝|暖肾|温肺|温中|回阳|D|
+70|患者，女，58岁。因暑天乘凉饮冷，出现恶寒发热，头痛脘痞，恶心，呕吐频作，食少泄泻，舌苔腻，脉濡，治疗应首选|黄连|藿香|生姜|竹茹|紫苏|B|藿香 解暑、止呕、化湿
+71|泽泻具有的功效是|泄热|清肝|健脾|清肺|解暑|A|
+72|滑石具有的功效是|清热除痹|清肝明目|清肺化痰|清热凉血|清解暑热|E|
+73|金钱草具有的功效是|清肺润燥|清肺化痰|泄热通便|解毒消肿|清热解暑|D|
+74|具有利湿祛浊、祛风除痹功效的药物是|泽泻|滑石|茵陈|萆薢|地肤子|D|
+75|具有利湿退黄、解毒疗疮功效的药物是|泽泻|滑石|茵陈|萆薢|地肤子|C|
+76|具有利湿退黄、散瘀止痛功效的药物是|茵陈|萆薢|虎杖|地肤子|金钱草|C|เล่มติ๊ก E (金钱草) แต่ในเล่มแก้เป็น C 虎杖
+77|半夏、天南星均具有的功效是|祛风止痉|消痞散结|降逆止呕|燥湿化痰|利气通络|D|
+78|具有降逆止呕功效的药物是|白前|旋复花|桔梗|前胡|白芥子|B|
+79|长于治疗寒痰咳喘、胸满胁痛的药物是|白芥子|紫苏子|杏仁|葶苈子|桔梗|A|葶苈子 大寒，属清化热痰药
+80|治疗痰壅气逆，咳喘痰多，胸闷食少，甚则不能平卧，宜选用的药物是|紫苏子、白芥子、莱菔子|紫菀、款冬花、川贝母|桑叶、贝母、北沙参|杏仁、麻黄、甘草|麻黄、石膏、杏仁|A|三子养亲汤
+81|治疗外感风热，咳嗽痰多，咽痛音哑，胸闷不舒者，应首选|百部|川贝母|桔梗|杏仁|旋覆花|C|
+82|桔梗具有的功效是|温肺祛痰|降气止呕|开宣肺气|燥湿化痰|利气宽胸|C|
+83|具有清热化痰、宽胸散结功效的药物是|海藻|竹沥|贝母|昆布|瓜蒌|E|
+84|能止咳平喘，润肠通便，且无毒性的药物是|葶苈子|杏仁|白芥子|黄药子|苏子|E|杏仁 有毒 (เล่มติ๊ก B แต่ในเล่มแก้เป็น E)
+85|百部的主要功效是|化痰|止咳|平喘|清肺|泻肺|B|润肺止咳，无论外感内伤、新久咳嗽；又善杀虫灭虱
+86|白茅根具有的功效是|解毒敛疮|消肿生肌|清热利尿|祛痰止咳|活血祛瘀|C|
+87|善治血热便血、痔血及肝热目赤头痛的药物是|虎杖|槐花|小蓟|地榆|大蓟|B|เล่มติ๊ก D (地榆) แต่ในเล่มแก้เป็น B — 地榆 ไม่มี 清肝明目
+88|患者胸部刺痛，固定不移，入夜更甚，时或心悸不宁，舌质紫暗，脉沉涩。治疗宜选用|艾叶|白及|三七|槐花|小蓟|C|
+89|具有止痢功效的药物是|白及|仙鹤草|棕榈炭|血余炭|炮姜|B|
+90|具有温经止血功效的药物是|侧柏叶|仙鹤草|白及|三七|炮姜|E|
+91|具有凉血止血功效的药物是|侧柏叶|仙鹤草|白及|三七|炮姜|A|
+92|具有活血止痛、行气解郁、凉血清心功效的药物是|川芎|丹参|延胡索|姜黄|郁金|E|川芎、延胡索、姜黄 性温；丹参 ไม่มี 行气
+93|治疗血瘀气滞，经行腹痛，兼风湿肩臂疼痛者应首选|桃仁|丹参|红花|姜黄|益母草|D|
+94|患者经期小腹胀痛拒按，胸胁乳房胀痛，经行不畅，月经色紫暗、有块，舌质紫暗，脉弦，治疗应首选|肉桂|艾叶|牡丹皮|川芎|青皮|D|气滞血瘀：牡丹皮 ไม่มี 行气；青皮 ไม่มี 活血
+95|具有利尿通淋功效的药物是|川芎|丹参|郁金|桃仁|牛膝|E|郁金 利胆退黄 ไม่ใช่ 淋证
+96|下列药物中，不具有行气止痛功效的药物是|川芎|郁金|丹参|三棱|姜黄|C|
+97|桃仁与红花共同的功效是|活血祛瘀|化瘀止血|利尿消肿|润肠通便|止咳平喘|A|桃仁 ยังมี 润肠通便、止咳平喘
+98|患者腰痛以酸软为主，喜按喜揉，腿膝无力，遇劳更甚，卧则减轻，治疗宜选用|牛膝|桃仁|红花|郁金|鸡血藤|A|
+99|破血行气首选|丹参|莪术|益母草|红花|川芎|B|
+100|下列具有消癥功效的药物是|水蛭|莪术|丹参|红花|姜黄|A|
+101|红花具有的功效是|活血行气，祛风止痛|活血行气，清心凉血|活血调经，除烦安神|活血通经，清热解毒|活血通经，祛瘀止痛|E|
+102|下列不属于牛膝功效的是|活血祛瘀|强健筋骨|引火归元|利尿通淋|补益肝肾|C|牛膝 引火(血)下行；引火归元 → 肉桂、附子
+103|患者失眠，健忘，心悸，自汗出，治疗应选用|朱砂|酸枣仁|合欢皮|远志|磁石|B|
+104|患者自幼患有痫证，近期发作较频，并见心神不安，心悸，失眠健忘，舌淡白，脉滑。治疗应选用|竹茹|茯苓|琥珀|党参|远志|E|
+105|治疗阴虚阳亢所致的烦躁不安，心悸失眠，头晕目眩，耳鸣者，应首选|决明子|地龙|钩藤|牡蛎|酸枣仁|E|⚠ เฉลยตามเล่ม 酸枣仁 — ตำราบางเล่มเฉลย 牡蛎
+106|既能活血消肿，又能解郁安神的药物是|合欢皮|酸枣仁|远志|琥珀|磁石|A|
+107|既能息风止痉，又能祛风湿、止痹痛的药物是|羚羊角|石决明|决明子|天麻|珍珠|D|เล่มติ๊ก A แต่ในเล่มแก้เป็น D — 羚羊角→清热解毒；天麻→祛风通络止痛
+108|羚羊角具有的功效是|平肝潜阳，软坚散结|息风止痉，降逆止血|平肝潜阳，清热解毒|平肝潜阳，祛风止痛|息风止痉，通络散结|C|软坚散结→牡蛎；降逆止血→赭石
+109|白僵蚕具有的功效是|收敛生肌|明目祛翳|解毒散结|燥湿化痰|消痰行水|C|
+110|石决明具有的功效是|补阳|通阳|升阳|潜阳|回阳|D|
+112|治疗湿浊蒙蔽清窍所致的神志昏乱，健忘、耳鸣者，应首选|磁石|竹茹|冰片|牛黄|石菖蒲|E|
+113|热闭、寒闭神昏，均常选用的药物是|石菖蒲|麝香|牛黄|羚羊角|苏合香|B|
+114|治疗脾胃虚寒，脘腹冷痛，兼寒饮伏肺，咳嗽气喘，痰多清稀者，应首选|附子|肉桂|干姜|细辛|高良姜|C|
+115|具有补火助阳功效的药物是|附子|干姜|细辛|花椒|高良姜|A|
+116|具有散寒止痛、疏肝下气、燥湿、助阳止泻功效的药物是|附子|肉桂|干姜|吴茱萸|高良姜|D|
+117|中阳衰微，胃有寒湿者忌用的药物是|太子参|西洋参|益智仁|菟丝子|山药|B|西洋参 性凉 清火
+118|治疗大失血、大吐泻所致体虚欲脱，脉微欲绝之证宜首选|西洋参|太子参|人参|党参|黄芪|C|
+119|山药具有的功效是|补肾固精|养血安神|补气升阳|益卫固表|补脾祛湿|A|
+120|甘草具有的功效是|补气燥湿|益气养阴|生津养血|托毒生肌|润肺止咳|E|
+121|生用燥湿利水、炒用健脾止泻的药物是|西洋参|白术|黄芪|人参|甘草|B|
+122|治疗热毒疮疡，咽喉肿痛，宜首选|甘草|黄芪|猪苓|苦参|桂枝|A|
+123|既能补血，又能止血，滋阴润肺的药是|白芍|当归|熟地黄|阿胶|三七|D|
+124|患者面色萎黄，眩晕，心悸，失眠，月经不调，兼见耳鸣，舌淡，脉弱。治疗应首选|骨碎补|补骨脂|枸杞子|熟地黄|黄精|D|
+125|白芍具有的功效是|补益精血，润肠通便|补血养阴，润肺止咳|平抑肝阳，柔肝止痛|养阴润肺，益胃生津|滋阴潜阳，清心除烦|C|
+126|何首乌具有的功效是|补血，润肺止咳|滋阴，补益心脾|解毒，润肠通便|养血，益胃生津|敛阴，补血益精|C|生用
+127|主要用于肺、胃阴虚证的药物是|北沙参|百合|石斛|墨旱莲|女贞子|A|
+128|润肺养阴、益胃生津、清心除烦、兼润肠通便是下列何药的功效|沙参|麦冬|玉竹|知母|天冬|B|
+129|具有清心安神功效的药物是|玉竹|龙眼肉|人参|莲子|百合|E|ในเล่มเขียนไว้ว่า E, A
+130|龟甲、鳖甲共同具有的功效是|养血补心|软坚散结|益肾健骨|滋阴潜阳|清肺化痰|D|
+131|患者腰膝酸软乏力，失眠多梦，心悸健忘。治疗宜选用|麦冬|百合|龟甲|续断|巴戟天|C|
+132|杜仲具有的功效是|补肝肾，强筋骨，安胎|补阳益阴，固精安胎|补肾壮阳，温脾止泻|补肝肾，行血脉，强筋骨|祛风湿，强筋骨，明目|A|
+133|补骨脂具有的功效是|补气健脾|温脾止泻|祛风除湿|固表止汗|益气生津|B|
+134|具有补肾壮阳、祛风除湿功效的药物是|肉苁蓉|淫羊藿|续断|鹿茸|杜仲|B|
+135|杜仲与续断均有的功效是|行血脉|止呕吐|逐寒湿|补肝肾|定喘嗽|D|
+136|具有固精缩尿、温脾摄唾功效的药物是|肉苁蓉|沙苑子|补骨脂|山茱萸|益智仁|E|
+137|具有补脾止泻、养心安神功效的药物是|山茱萸|五倍子|莲子|诃子|金樱子|C|
+138|治疗蛔虫引起蛔厥，腹痛呕吐，肺虚久咳，应首选|槟榔|花椒|乌梅|使君子|苦楝皮|C|
+139|泻痢日久，便血脱肛，崩漏带下，宜选用|乌梅|五味子|龙骨|诃子|赤石脂|E|
+140|山茱萸具有的功效是|补益肝肾，敛疮|收敛固涩，止咳|收敛固涩，止血|补益肝肾，润肺|补肾涩精，止泻|E|
+141|具有固表止汗、益气除热功效的药物是|麻黄根|浮小麦|麻黄|五味子|山茱萸|B|
+</script>
 <script id="set5" type="text/plain">
 1|中心是|五脏|whole
 2|有机整体的主宰是|心|org
@@ -669,8 +812,8 @@ const LS="tcm-nk-exam-v1-"+TCM_AUTH;
 function load(){let loc={},lt=0;try{loc=JSON.parse(localStorage.getItem(LS))||{};lt=loc._t||0}catch(e){}
   const r=window.__REMOTE;if(r&&r.st&&(r.t||0)>=lt)return r.st;return loc}
 function save(){S._t=Date.now();try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}if(window.__cloud)window.__cloud.save(S)}
-const S=Object.assign({pool:"p1",dis:[],shuffle:false,wrongOnly:false,unansOnly:false,seed:{p1:1,p2:1,p3:1,p4:1,p5:1},ans:{p1:{},p2:{},p3:{},p4:{},p5:{}},idx:{p1:0,p2:0,p3:0,p4:0,p5:0},oseed:{p1:0,p2:0,p3:0,p4:0,p5:0},theme:null,hl:{},pen:"y",hlOn:true},load());
-["p1","p2","p3","p4","p5"].forEach(p=>{S.seed[p]=S.seed[p]||1;S.ans[p]=S.ans[p]||{};S.idx[p]=S.idx[p]||0;S.oseed=S.oseed||{};S.oseed[p]=S.oseed[p]||0;S.hl=S.hl||{};S.hl[p]=S.hl[p]||{};});
+const S=Object.assign({pool:"p1",dis:[],shuffle:false,wrongOnly:false,unansOnly:false,seed:{p1:1,p2:1,p3:1,p4:1,p5:1,p6:1},ans:{p1:{},p2:{},p3:{},p4:{},p5:{},p6:{}},idx:{p1:0,p2:0,p3:0,p4:0,p5:0,p6:0},oseed:{p1:0,p2:0,p3:0,p4:0,p5:0,p6:0},theme:null,hl:{},pen:"y",hlOn:true},load());
+["p1","p2","p3","p4","p5","p6"].forEach(p=>{S.seed[p]=S.seed[p]||1;S.ans[p]=S.ans[p]||{};S.idx[p]=S.idx[p]||0;S.oseed=S.oseed||{};S.oseed[p]=S.oseed[p]||0;S.hl=S.hl||{};S.hl[p]=S.hl[p]||{};});
 
 // ---------- data ----------
 const ZJ=document.getElementById("zhiji").textContent.trim().split("\n"),CS=document.getElementById("cases").textContent.trim().split("\n");
@@ -782,20 +925,26 @@ function buildP5(seed){
     const opts=shuf([{text:f.a,ok:true,exp:`第${f.n}条：${f.st}—${f.a}`+(f.note?`（${f.note}）`:"")},...ds.map(x=>({text:x,exp:exp5(x,f)}))],R);
     return {id:"p5-"+f.n,d:topic5(f.n),tag:topic5(f.n)+" · 第"+f.n+"条",q:`${f.st}（　　）`,opts,ansText:f.a,also:f.note?`<span style="color:var(--bad)">${f.note}</span>`:""}});
 }
+// P6: 中药学 MCQ (photographed review book, answers per the book's marks / user's corrections)
+const T6R=[[20,"总论"],[30,"解表药"],[48,"清热药"],[51,"泻下药"],[56,"理气药"],[58,"消食药"],[60,"驱虫药"],[67,"祛风湿药"],[70,"化湿药"],[76,"利水渗湿药"],[85,"化痰止咳平喘药"],[91,"止血药"],[102,"活血化瘀药"],[106,"安神药"],[111,"平肝息风药"],[113,"开窍药"],[116,"温里药"],[136,"补益药"],[141,"收涩药"]];
+const T6=T6R.map(x=>x[1]);const topic6=n=>T6R.find(x=>n<=x[0])[1];
+const F6=document.getElementById("set6").textContent.trim().split("\n").map(l=>{const p=l.split("|");return {n:+p[0],st:p[1],o:p.slice(2,7),a:"ABCDE".indexOf(p[7]),note:p[8]||""}});
+function buildP6(){return F6.map(f=>({id:"p6-"+f.n,d:topic6(f.n),tag:topic6(f.n)+" · 第"+f.n+"题",q:`${f.st}（　　）`,
+  opts:f.o.map((t,i)=>({text:t,ok:i===f.a,exp:i===f.a?"เฉลยตามเล่ม":""})),ansText:f.o[f.a],also:f.note?(f.note.startsWith("⚠")?`<span style="color:var(--bad)">${f.note}</span>`:"📝 "+f.note):""}))}
 function alsoNote(r){const o=usesOf(r.f).filter(x=>x!==r);return o.length?"ตำรับนี้ในไฟล์ใช้กับอีก: "+o.map(x=>`<span class="zh">${pair(x)}</span>`).join(" , "):""}
 
 let Q={};
-function rebuild(p){Q[p]=({p1:buildP1,p2:buildP2,p3:buildP3,p4:buildP4,p5:buildP5})[p](S.seed[p])}
-["p1","p2","p3","p4","p5"].forEach(rebuild);
+function rebuild(p){Q[p]=({p1:buildP1,p2:buildP2,p3:buildP3,p4:buildP4,p5:buildP5,p6:buildP6})[p](S.seed[p])}
+["p1","p2","p3","p4","p5","p6"].forEach(rebuild);
 // answers stored as option text (so choice order can change); migrate old index answers
-["p1","p2","p3","p4","p5"].forEach(p=>{const A=S.ans[p];Q[p].forEach(q=>{if(typeof A[q.id]==="number")A[q.id]=q.opts[A[q.id]]?q.opts[A[q.id]].text:undefined})});
+["p1","p2","p3","p4","p5","p6"].forEach(p=>{const A=S.ans[p];Q[p].forEach(q=>{if(typeof A[q.id]==="number")A[q.id]=q.opts[A[q.id]]?q.opts[A[q.id]].text:undefined})});
 const isOk=(q,a)=>a===q.ansText;
 function ord(q){const s=S.oseed[S.pool];return s?shuf(q.opts,rng(s^hashStr(q.id))):q.opts}
 
 // ---------- view ----------
 const $=id=>document.getElementById(id);
 let view=[];
-const T5=["整体观念","阴阳","五行","藏象"];const topics=()=>S.pool==="p5"?T5:DIS;
+const T5=["整体观念","阴阳","五行","藏象"];const topics=()=>S.pool==="p5"?T5:S.pool==="p6"?T6:DIS;
 function inDis(q){const act=S.dis.filter(d=>topics().includes(d));if(!act.length)return true;const ds=Array.isArray(q.d)?q.d:[q.d];return ds.some(d=>act.includes(d))}
 function computeView(keepId){
   const A=S.ans[S.pool];
@@ -809,8 +958,8 @@ function computeView(keepId){
 }
 function renderChips(){
   const c=$("chips");const TP=topics();const act=S.dis.filter(d=>TP.includes(d));
-  if(c.dataset.set===String(TP===T5)&&c.children.length===TP.length+1){[...c.children].forEach((b,i)=>b.setAttribute("aria-pressed",i===0?(act.length?"false":"true"):(act.includes(TP[i-1])?"true":"false")));return}
-  c.innerHTML="";c.dataset.set=String(TP===T5);
+  if(c.dataset.set===S.pool+(TP===DIS?"d":"")&&c.children.length===TP.length+1){[...c.children].forEach((b,i)=>b.setAttribute("aria-pressed",i===0?(act.length?"false":"true"):(act.includes(TP[i-1])?"true":"false")));return}
+  c.innerHTML="";c.dataset.set=S.pool+(TP===DIS?"d":"");
   const all=document.createElement("button");all.className="chip";all.textContent="ทั้งหมด";all.setAttribute("aria-pressed",act.length?"false":"true");
   all.onclick=()=>{S.dis=S.dis.filter(d=>!TP.includes(d));S.idx[S.pool]=0;save();full()};c.appendChild(all);
   TP.forEach(d=>{const b=document.createElement("button");b.className="chip";b.textContent=d;b.setAttribute("aria-pressed",act.includes(d)?"true":"false");
@@ -892,7 +1041,7 @@ $("reroll").onclick=()=>{S.seed[S.pool]=(Math.random()*1e9)|0;S.ans[S.pool]={};S
 $("swap").onclick=()=>{S.oseed[S.pool]=((Math.random()*1e9)|0)||1;save();renderCard()};
 {let armed=null;const b=$("clearhl");b.onclick=()=>{
   if(!armed){b.textContent="แตะอีกครั้งเพื่อยืนยัน";b.style.color="var(--bad)";armed=setTimeout(()=>{armed=null;b.textContent="ล้างไฮไลท์ทั้งหมด";b.style.color=""},3000);return}
-  clearTimeout(armed);armed=null;S.hl={p1:{},p2:{},p3:{},p4:{},p5:{}};save();renderCard();b.textContent="ล้างแล้ว ✓";b.style.color="";setTimeout(()=>b.textContent="ล้างไฮไลท์ทั้งหมด",1500)}}
+  clearTimeout(armed);armed=null;S.hl={p1:{},p2:{},p3:{},p4:{},p5:{},p6:{}};save();renderCard();b.textContent="ล้างแล้ว ✓";b.style.color="";setTimeout(()=>b.textContent="ล้างไฮไลท์ทั้งหมด",1500)}}
 $("reset").onclick=()=>{S.ans[S.pool]={};S.idx[S.pool]=0;save();full()};
 $("prev").onclick=()=>go(-1);$("next").onclick=()=>go(1);
 document.addEventListener("mousedown",e=>{if(e.target.closest("button"))e.preventDefault()});
